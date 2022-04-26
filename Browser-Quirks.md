@@ -2,7 +2,7 @@ Web browsers weren't really envisioned to be morse code entry devices, and as a 
 
 # Safari (iPhone / iPad)
 
-* Entering an "A" anywhere on the screen will highlight the nearest word. This happens on every web page, not just Vail.
+* Tapping (with your finger) an "A" anywhere on the screen will highlight the nearest word. This happens on every web page, not just Vail.
 
 
 # Chrome OS (Chromebook)
