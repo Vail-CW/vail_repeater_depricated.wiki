@@ -6,21 +6,14 @@ Vail is a Continuous Waveform (CW) repeater. You can send a signal on it, and an
 It was named after Alfred Vail, who, along with Samuel Morse, created and popularized "Morse Code".
 
 
-How To Get Started
+Getting Started
 ==================
 
 When you first open Vail, you are using the "straight key". You can press the button labeled "Key" to send a beep, and you will hear a tone.
 
 When someone sends something back, you will hear a lower tone.
 
-Shortcuts
-----------
-
-* On a computer keyboard, you can press the enter key. 
-* If you have a game controller, you can press A or B. 
-* If you have a MIDI keyboard, you can play C in any octave.
-
-
+Once you've figured out the basics, check out the longer [Getting Started](Getting-Started) page.
 
 Other Stuff Of Interest
 ==================
