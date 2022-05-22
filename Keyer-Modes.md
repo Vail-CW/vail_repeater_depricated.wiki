@@ -34,7 +34,7 @@ Same as ElBug. If any key is pressed at the moment a dit or dah begins transmitt
 
 ## Keyahead
 
-Same as Ultimatic, but "remembers" as many keys as you press. If you are transmitting slow enough, you can enter in a Q before the first dah has finished.
+Same as Ultimatic, but "remembers" as many keys as you press, just like a computer keyboard. If you are transmitting slowly enough, you can enter in a Q before the first dah has finished.
 
 ## Thank-You
 
