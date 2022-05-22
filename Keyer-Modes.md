@@ -22,7 +22,7 @@ Same as Single Dot. If you press the right paddle while something is being trans
 
 ## Plain Iambic
 
-Same as ElBug. Holding both alternates between dit and dah.
+Same as ElBug. Holding both paddles alternates between dit and dah.
 
 ## Iambic A
 
