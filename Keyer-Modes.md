@@ -14,11 +14,11 @@ Left paddle sends "dot", right paddle sends "dit". Whichever was pressed most re
 
 ## Single Dot
 
-Same as ElBug. If you press the left paddle while something is being transmitted, it sends a dit next.
+Same as ElBug. If you press the left paddle while something is being transmitted, it sends a dit next, even if you let go immediately.
 
 ## Ultimatic
 
-Same as Single Dot. If you press the right paddle while something is being transmitted, it sends a dah next.
+Same as Single Dot. If you press the right paddle while something is being transmitted, it sends a dah next, even if you let go immediately.
 
 ## Plain Iambic
 
