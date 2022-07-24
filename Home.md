@@ -28,6 +28,7 @@ More information is available at the [Vail Adapter Project Page](https://github.
 Other Stuff Of Interest
 ==================
 
+* [VBand](https://hamradio.solutions/vband/) is a similar site with features that might make it easier for people new to Morse Code.
 * There is a [Vail Adapter](https://github.com/nealey/vail-adapter/) which will allow you to transmit with a paddle without needing the browser window in focus. You can even QSO with the screen locked!
 * Google made a [learn Morse code](https://morse.withgoogle.com/learn/) tool that I like a lot.
 * There is a [Vail Discord](https://discord.gg/GBzj8cBat7) run by Vail user K6JSC.
