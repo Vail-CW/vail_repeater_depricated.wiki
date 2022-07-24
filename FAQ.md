@@ -49,6 +49,8 @@ It means this repeater doesn't repeat anything: nothing you key in will be sent 
 ## How can I help?
 
 * Improve the source code
+* Help me with this wiki
+* Hang out on Discord and help new users
 * Email me and let me know you're using it
 * Vail costs me 50¢ a year to run: you could buy me a cup of coffee every 5 years or so to offset the expense
 
