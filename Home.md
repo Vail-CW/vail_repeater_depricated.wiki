@@ -15,6 +15,16 @@ When someone sends something back, you will hear a lower tone.
 
 Once you've figured out the basics, check out the longer [Getting Started](Getting-Started) page.
 
+
+Vail Adapter
+============
+
+I've made a USB adapter that lets you use your existing key/paddle with Vail. It's like the VBand adapter with some neat enhancements.
+More information is available at the [Vail Adapter Project Page](https://github.com/nealey/vail-adapter/).
+
+<img width="400" src="https://github.com/nealey/vail-adapter/raw/master/doc/vail-adapter-v2.jpg" alt="Vail Adapter Photo">
+
+
 Other Stuff Of Interest
 ==================
 
