@@ -8,6 +8,7 @@ Shortcuts
 * On a computer keyboard, you can press the enter key as well as z x c , . / [ ] keys.
 * If you have a game controller, you can press A or B.
 * If you have a MIDI keyboard, you can play C in any octave.
+* If you have a [vail adapter](https://github.com/nealey/vail-adapter/), you can press your straight key :)
 
 Practice Repeaters
 -----------------
