@@ -1,5 +1,7 @@
 Vail implement nine (9) keyer modes!  In each mode, there are up to two (2) keys or paddles.
 
+"Iambic B" is the one most people are used to these days.
+
 ## Straight / Cootie
 
 Both left and right paddles transmit for as long as you hold them down.
