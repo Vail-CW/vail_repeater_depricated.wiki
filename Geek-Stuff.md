@@ -2,9 +2,9 @@
 
 The Vail websockets protocol is described in [protocol.md](https://github.com/nealey/vail/blob/main/docs/protocol.md)
 
-The [API demo](https://vail.woozle.org/testing/api-demo.html) will help if you are writing JavaScript.
+The [API demo](https://vail.woozle.org/api-demo.html) will help if you are writing JavaScript.
 
-The [protocol demo](https://vail.woozle.org/testing/protocol-demo.html) will help if you are working with Arduino or another language.
+The [protocol demo](https://vail.woozle.org/protocol-demo.html) will help if you are working with Arduino or another language.
 
 
 # How Vail Gets Realtime Morse Code across the Internet
